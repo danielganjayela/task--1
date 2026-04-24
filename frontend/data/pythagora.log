@@ -840,3 +840,110 @@ Extra context: {
 2026-04-21T08:19:42.063Z INFO [MainProvider] First file opened, creating split view
 2026-04-21T08:19:42.794Z INFO [TabsManager] First file opened, triggering split view
 2026-04-21T08:19:42.797Z INFO [MainProvider] First file opened, creating split view
+2026-04-24T07:24:05.766Z INFO Is remote: false
+2026-04-24T07:24:05.768Z INFO Starting Local. Installation path: undefined
+2026-04-24T07:24:05.770Z INFO [MainProvider] Creating new MainProvider instance...
+2026-04-24T07:24:05.772Z INFO [TabsManager] Code view listener set up at initialization
+2026-04-24T07:24:05.773Z INFO Installation path exists: c:\Users\josep\OneDrive\Desktop\frontend\one\frontend\one
+2026-04-24T07:24:05.775Z INFO Initializing database with URL: file:C:\Users\josep\AppData\Local\Temp\pythagora-temp\pythagora.db
+2026-04-24T07:24:05.781Z INFO New database detected, running full prisma setup...
+2026-04-24T07:24:05.782Z INFO [c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19] Project root:
+2026-04-24T07:24:05.783Z INFO [c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\prisma\schema.prisma] Schema path:
+2026-04-24T07:24:05.783Z INFO [file:C:\Users\josep\AppData\Local\Temp\pythagora-temp\pythagora.db] Database URL:
+2026-04-24T07:24:05.784Z INFO [true] Schema exists:
+2026-04-24T07:24:05.785Z INFO Running prisma generate first...
+2026-04-24T07:24:05.854Z ERROR Database initialization error
+Error: Command failed: node "c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\prisma\build\index.js" generate --schema="c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\prisma\schema.prisma"
+'node' is not recognized as an internal or external command,
+operable program or batch file.
+
+Stack: Error: Command failed: node "c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\prisma\build\index.js" generate --schema="c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\prisma\schema.prisma"
+'node' is not recognized as an internal or external command,
+operable program or batch file.
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:949:11)
+    at execSync (node:child_process:1021:15)
+    at node:electron/js2c/node_init:2:17346
+    at PrismaSession.ensureDatabaseSync (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\core\CustomPrismaSession.js:91:65)
+    at new PrismaSession (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\core\CustomPrismaSession.js:17:18)
+    at PrismaSession.getInstance (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\core\CustomPrismaSession.js:28:38)
+    at initializeDatabase (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:45:45)
+    at activate (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:107:15)
+    at wb._activate (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:15965)
+    at wb._waitForDepsThenActivate (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:15907)
+    at wb._initialize (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:15274)
+Extra context: {
+  "stdout": "",
+  "stderr": "'node' is not recognized as an internal or external command,\r\noperable program or batch file.\r\n",
+  "signal": null,
+  "message": "Command failed: node \"c:\\Users\\josep\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.6.19\\node_modules\\prisma\\build\\index.js\" generate --schema=\"c:\\Users\\josep\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.6.19\\prisma\\schema.prisma\"\n'node' is not recognized as an internal or external command,\r\noperable program or batch file.\r\n"
+}
+2026-04-24T07:24:05.869Z ERROR Failed to ensure database
+Error: Command failed: node "c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\prisma\build\index.js" generate --schema="c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\prisma\schema.prisma"
+'node' is not recognized as an internal or external command,
+operable program or batch file.
+
+Stack: Error: Command failed: node "c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\node_modules\prisma\build\index.js" generate --schema="c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\prisma\schema.prisma"
+'node' is not recognized as an internal or external command,
+operable program or batch file.
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:949:11)
+    at execSync (node:child_process:1021:15)
+    at node:electron/js2c/node_init:2:17346
+    at PrismaSession.ensureDatabaseSync (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\core\CustomPrismaSession.js:91:65)
+    at new PrismaSession (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\core\CustomPrismaSession.js:17:18)
+    at PrismaSession.getInstance (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\core\CustomPrismaSession.js:28:38)
+    at initializeDatabase (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:45:45)
+    at activate (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:107:15)
+    at wb._activate (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:15965)
+    at wb._waitForDepsThenActivate (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:15907)
+    at wb._initialize (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:15274)
+Extra context: {
+  "stdout": "",
+  "stderr": "'node' is not recognized as an internal or external command,\r\noperable program or batch file.\r\n",
+  "signal": null,
+  "message": "Command failed: node \"c:\\Users\\josep\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.6.19\\node_modules\\prisma\\build\\index.js\" generate --schema=\"c:\\Users\\josep\\.vscode\\extensions\\pythagoratechnologies.pythagora-vs-code-2.6.19\\prisma\\schema.prisma\"\n'node' is not recognized as an internal or external command,\r\noperable program or batch file.\r\n"
+}
+2026-04-24T07:24:05.873Z INFO Database initialized successfully
+2026-04-24T07:24:05.876Z INFO [Migration] Checking for database migration...
+2026-04-24T07:24:05.877Z INFO [Migration] No migration needed
+2026-04-24T07:26:26.236Z INFO [TabsManager] First file opened, triggering split view
+2026-04-24T07:26:26.236Z INFO [MainProvider] First file opened, creating split view
+2026-04-24T07:28:53.043Z INFO [TabsManager] First file opened, triggering split view
+2026-04-24T07:28:53.045Z INFO [MainProvider] First file opened, creating split view
+2026-04-24T07:29:06.944Z INFO [TabsManager] First file opened, triggering split view
+2026-04-24T07:29:06.946Z INFO [MainProvider] First file opened, creating split view
+2026-04-24T07:32:59.804Z INFO Closing entire Pythagora extension...
+2026-04-24T07:32:59.811Z ERROR Error closing extension
+Error: Canceled
+Stack: Canceled: Canceled
+    at new QI (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:151698)
+    at i._remoteCall (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:157750)
+    at Proxy.r.<computed>.s.charCodeAt.r.<computed> (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:407:154545)
+    at xg._doExecuteCommand (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:48120)
+    at xg.executeCommand (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:501:47567)
+    at Object.executeCommand (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:639:135747)
+    at closeEntirePythagoraExtension (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:542:31)
+    at Object.deactivate (c:\Users\josep\.vscode\extensions\pythagoratechnologies.pythagora-vs-code-2.6.19\out\extension.js:409:15)
+    at uP._deactivate (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:505:14479)
+    at file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:505:12006
+    at Array.map (<anonymous>)
+    at uP._deactivateAll (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:505:11994)
+    at uP.terminate (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:505:12345)
+    at i.terminate (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:507:1072)
+    at js (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:831:11700)
+    at rp.value (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:831:9847)
+    at E._deliver (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:403:3043)
+    at E.fire (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:403:3361)
+    at as.fire (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:405:8437)
+    at MessagePortMain.<anonymous> (file:///c:/Users/josep/AppData/Local/Programs/Microsoft%20VS%20Code/560a9dba96/resources/app/out/vs/workbench/api/node/extensionHostProcess.js:831:8082)
+    at MessagePortMain.emit (node:events:519:28)
+    at Object.MessagePortMain._internalPort.emit (node:electron/js2c/utility_init:2:2959)
+    at Object.callbackTrampoline (node:internal/async_hooks:130:17)
+Extra context: {
+  "message": "Canceled"
+}
